@@ -1,0 +1,2 @@
+-- vim.cmd([[colorscheme tokyonight]])
+-- see lua/plugins/colorscheme.lua
